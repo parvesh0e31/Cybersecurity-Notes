@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "cae6bc5d9a8b15d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "d50189b856418479",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "320074988f0b599b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTML for Cybersecurity — Complete Notes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1460974092b67a95",
+    "type": "split",
+    "children": [
+      {
+        "id": "0e1b871f8601c6df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e733d4c247a22957",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8a9d56e41e0a18c1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7ad8972e6c8879f1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cfb7bf5e617b12c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "80c3a530ae43d816",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c9e3a249a96eac6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e394ba08615db403",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "27c172536f0b15c5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f973cf573a700ce2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ebb60b5c0bb077fa",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "320074988f0b599b",
+  "lastOpenFiles": [
+    "javascript/JavaScript for Cybersecurity — Part 8_ JavaScript for Web Pentesting & XSS.md",
+    "javascript/JavaScript for Cybersecurity — Part 7_ Browser Storage, Cookies & Web Security Concepts.md",
+    "javascript/JavaScript for Cybersecurity — Part 6_ Fetch, APIs, JSON & Asynchronous JavaScript.md",
+    "javascript/JavaScript for Cybersecurity — Part 5_ Events, Forms & Client-Side Validation.md",
+    "javascript/JavaScript for Cybersecurity — Part 4_ DOM & Browser Interaction.md",
+    "javascript/JavaScript for Cybersecurity — Part 3_ Arrays, Objects & Important Methods.md",
+    "javascript/JavaScript for Cybersecurity — Part 2_ Functions, Scope & Error Handling.md",
+    "javascript/JavaScript for Cybersecurity — Part 1_ Fundamentals.md",
+    "javascript",
+    "css/CSS for Cybersecurity — Complete Notes.md",
+    "html/CSS for Cybersecurity — Complete Notes.md",
+    "html/HTML for Cybersecurity — Complete Notes.md",
+    "css/HTML for Cybersecurity — Complete Notes.md",
+    "css"
+  ]
+}
