@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "html/HTML for Cybersecurity — Complete Notes.md",
-                "mode": "source",
+                "file": "javascript/JavaScript for Cybersecurity — Part 1_ Fundamentals.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HTML for Cybersecurity — Complete Notes"
+              "title": "JavaScript for Cybersecurity — Part 1_ Fundamentals"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "320074988f0b599b",
   "lastOpenFiles": [
+    "html/HTML for Cybersecurity — Complete Notes.md",
     "javascript/JavaScript for Cybersecurity — Part 8_ JavaScript for Web Pentesting & XSS.md",
     "javascript/JavaScript for Cybersecurity — Part 7_ Browser Storage, Cookies & Web Security Concepts.md",
     "javascript/JavaScript for Cybersecurity — Part 6_ Fetch, APIs, JSON & Asynchronous JavaScript.md",
@@ -201,7 +202,6 @@
     "javascript",
     "css/CSS for Cybersecurity — Complete Notes.md",
     "html/CSS for Cybersecurity — Complete Notes.md",
-    "html/HTML for Cybersecurity — Complete Notes.md",
     "css/HTML for Cybersecurity — Complete Notes.md",
     "css"
   ]
