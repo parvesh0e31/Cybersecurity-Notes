@@ -185,8 +185,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "a889e79be6eb5a73",
+  "active": "646b9e11e1a64f79",
   "lastOpenFiles": [
+    "Host Discovery with Nmap.md",
     "DNS Enumeration.md",
     "DNS enumeration/DNS Enumeration.md",
     "DNS enumeration"
