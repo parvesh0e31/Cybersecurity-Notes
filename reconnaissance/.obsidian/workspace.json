@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Host Discovery with Nmap.md.md",
+                "file": "Host Discovery with Nmap/Host Discovery with Nmap.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "Host Discovery with Nmap.md"
             }
+          },
+          {
+            "id": "7ec31949364ce685",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Nmap Bounce Scan/Nmap FTP Bounce Scan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Nmap FTP Bounce Scan"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,8 +203,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "99fcedc4a921d218",
+  "active": "7ec31949364ce685",
   "lastOpenFiles": [
+    "Port scanning with nmap/Nmap Port Scanning.md",
+    "Nmap Bounce Scan/Nmap FTP Bounce Scan.md",
+    "Host Discovery with Nmap/Host Discovery with Nmap.md.md",
+    "Nmap Bounce Scan",
+    "Port scanning with nmap",
     "Host Discovery with Nmap.md.md"
   ]
 }
