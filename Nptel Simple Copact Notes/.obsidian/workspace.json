@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "computer networks/Computer Networks part 1.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "computer networks/Computer Networks part 1.md",
+                "file": "computer networks/Computer Networks part 2 or week 2.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Computer Networks part 1"
+              "title": "Computer Networks part 2 or week 2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,7 +97,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "a03ef30d6dd0dd63",
@@ -200,10 +200,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "19c543da0db2956e",
+  "active": "c35739941e4dbb6f",
   "lastOpenFiles": [
-    "computer networks/Computer Networks part 1.md",
     "computer networks/Computer Networks part 2 or week 2.md",
+    "computer networks/Computer Networks part 1.md",
     "Screenshot From 2026-10-03 15-14-42.png",
     "computer networks/dofj.md",
     "dofj.md",
