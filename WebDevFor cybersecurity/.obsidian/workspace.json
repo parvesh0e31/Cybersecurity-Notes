@@ -13,15 +13,450 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "javascript/JavaScript for Cybersecurity — Part 1_ Fundamentals.md",
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JavaScript for Cybersecurity — Part 1_ Fundamentals"
+              "title": "HTML for Cybersecurity — Complete Notes"
+            }
+          },
+          {
+            "id": "86d7fbd954cf8c6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/HTTP & HTTPS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTTP & HTTPS"
+            }
+          },
+          {
+            "id": "3f01867e13e22bcb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/HTTP PART 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTTP PART 2"
+            }
+          },
+          {
+            "id": "908610e163796c6d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/cookie.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cookie"
+            }
+          },
+          {
+            "id": "bfb6bd878bd6a7fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Authentication for Cybersecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Authentication for Cybersecurity"
+            }
+          },
+          {
+            "id": "8dde0d1cf03402f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Authentication for Cybersecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Authentication for Cybersecurity"
+            }
+          },
+          {
+            "id": "67c432fc3b8d1ec6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/SQL & DATABASE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SQL & DATABASE"
+            }
+          },
+          {
+            "id": "6704278ec8eac18a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Api & WEB application.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Api & WEB application"
+            }
+          },
+          {
+            "id": "e4659980aee7c2b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Browser Security.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Browser Security"
+            }
+          },
+          {
+            "id": "5e02b9519c6bcd5d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Common Web Vulnerabilities for Cybersecurity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Common Web Vulnerabilities for Cybersecurity"
+            }
+          },
+          {
+            "id": "0d97312a168d2a82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Burp Suite for Web Pentesting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Burp Suite for Web Pentesting"
+            }
+          },
+          {
+            "id": "51b30fc2cecbd458",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Practical Web Pentesting Methodology & PortSwigger Labs — Complete Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Practical Web Pentesting Methodology & PortSwigger Labs — Complete Notes"
+            }
+          },
+          {
+            "id": "3c481f2beadbefda",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/PortSwigger Web Security Academy — Essential Skills & HTTP Basics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PortSwigger Web Security Academy — Essential Skills & HTTP Basics"
+            }
+          },
+          {
+            "id": "a9bf3429c2d0a78c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/SQL Injection(SQLi).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SQL Injection(SQLi)"
+            }
+          },
+          {
+            "id": "523a48f9a3d5dddf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/XSS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "XSS"
+            }
+          },
+          {
+            "id": "5d0bedc81dc91e85",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/HTTP PART 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTTP PART 2"
+            }
+          },
+          {
+            "id": "8c6092c6d4579223",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/File Upload Vulnerabilities.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "File Upload Vulnerabilities"
+            }
+          },
+          {
+            "id": "14dae80e5c733827",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/Path Traversal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Path Traversal"
+            }
+          },
+          {
+            "id": "d2e8db7f9c30d50c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Server-Side Request Forgery (SSRF).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Server-Side Request Forgery (SSRF)"
+            }
+          },
+          {
+            "id": "29a6bf76732774ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Business Logic Vulnerabilities.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Business Logic Vulnerabilities"
+            }
+          },
+          {
+            "id": "a8051ec4035b28d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Race Conditions — Beginner Practical Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Race Conditions — Beginner Practical Guide"
+            }
+          },
+          {
+            "id": "b9410d4df56b696d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "# Security Misconfiguration — Beginner Practical Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "# Security Misconfiguration — Beginner Practical Guide"
+            }
+          },
+          {
+            "id": "03e5ec30152f2731",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rest for the webdev/HTTP & HTTPS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTTP & HTTPS"
+            }
+          },
+          {
+            "id": "a9a340207c54e73c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cryptographic Failures — Beginner Practical Guide.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cryptographic Failures — Beginner Practical Guide"
+            }
+          },
+          {
+            "id": "08efa781f25b06ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "76eca49c8d64b956",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "60c5221a95908b2e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 2"
+            }
+          },
+          {
+            "id": "0d98696a894e5a30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 3"
+            }
+          },
+          {
+            "id": "4a61a249936ee8dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 4"
+            }
+          },
+          {
+            "id": "612fe52fea597f82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 5"
+            }
+          },
+          {
+            "id": "e35d97ff17cd6936",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 6.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 6"
+            }
+          },
+          {
+            "id": "26e4aad81449c9cc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "html/HTML for Cybersecurity — Complete Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HTML for Cybersecurity — Complete Notes"
             }
           }
-        ]
+        ],
+        "currentTab": 31
       }
     ],
     "direction": "vertical"
@@ -40,7 +475,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,21 +623,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "320074988f0b599b",
+  "active": "26e4aad81449c9cc",
   "lastOpenFiles": [
-    "html/HTML for Cybersecurity — Complete Notes.md",
-    "javascript/JavaScript for Cybersecurity — Part 8_ JavaScript for Web Pentesting & XSS.md",
-    "javascript/JavaScript for Cybersecurity — Part 7_ Browser Storage, Cookies & Web Security Concepts.md",
-    "javascript/JavaScript for Cybersecurity — Part 6_ Fetch, APIs, JSON & Asynchronous JavaScript.md",
-    "javascript/JavaScript for Cybersecurity — Part 5_ Events, Forms & Client-Side Validation.md",
-    "javascript/JavaScript for Cybersecurity — Part 4_ DOM & Browser Interaction.md",
     "javascript/JavaScript for Cybersecurity — Part 3_ Arrays, Objects & Important Methods.md",
-    "javascript/JavaScript for Cybersecurity — Part 2_ Functions, Scope & Error Handling.md",
-    "javascript/JavaScript for Cybersecurity — Part 1_ Fundamentals.md",
+    "html/HTML for Cybersecurity — Complete Notes.md",
+    "# Injection Vulnerabilities — Beyond SQL Injection.md",
+    "Rest for the webdev/# Security Misconfiguration — Beginner Practical Guide.md",
+    "Rest for the webdev/# OAuth 2.0 and OpenID Connect Security — Beginner Practical Guide.md",
+    "Rest for the webdev/# JSON Web Token (JWT) Security Vulnerabilities — Beginner Practical Guide.md",
+    "Rest for the webdev/# Injection Vulnerabilities — Beyond SQL Injection.md",
+    "Rest for the webdev/# CORS Misconfiguration and Testing.md",
+    "Rest for the webdev/# API Security Testing — Deep Dive.md",
+    "Rest for the webdev/XML External Entity (XXE) Injection — Beginner Practical Guide.md",
+    "Rest for the webdev/Server-Side Request Forgery (SSRF).md",
+    "Rest for the webdev/Race Conditions — Beginner Practical Guide.md",
+    "Rest for the webdev/OS Command Injection — Beginner Practical Guide.md",
+    "Rest for the webdev/Information Disclosure — Beginner Practical Guide.md",
+    "Rest for the webdev/Cryptographic Failures — Beginner Practical Guide.md",
+    "Rest for the webdev/Clickjacking and UI Redressing — Beginner Practical Guide.md",
+    "Rest for the webdev/Business Logic Vulnerabilities.md",
+    "Untitled.md",
+    "XML External Entity (XXE) Injection — Beginner Practical Guide.md",
+    "OS Command Injection — Beginner Practical Guide.md",
+    "# OAuth 2.0 and OpenID Connect Security — Beginner Practical Guide.md",
+    "# JSON Web Token (JWT) Security Vulnerabilities — Beginner Practical Guide.md",
+    "# API Security Testing — Deep Dive.md",
+    "# CORS Misconfiguration and Testing.md",
+    "Clickjacking and UI Redressing — Beginner Practical Guide.md",
+    "Cryptographic Failures — Beginner Practical Guide.md",
+    "Untitled",
+    "Rest for the webdev",
     "javascript",
-    "css/CSS for Cybersecurity — Complete Notes.md",
-    "html/CSS for Cybersecurity — Complete Notes.md",
-    "css/HTML for Cybersecurity — Complete Notes.md",
     "css"
   ]
 }
