@@ -1,146 +1,378 @@
-I can confirm that I have access to your uploaded notes for Week 1 of the NPTEL Computer Networks course.The available files cover:
-
-  
-
-- **Lecture 1a & 1b:** Introduction, ARPANET History, Protocols, RFCs, and OSI Reference Model.
-    
-      
-    
-- **Lecture 2a & 2b:** Internet Access, Network Topologies (Bus, Ring, Star, Mesh), and Physical Media.
-    
-      
-    
-- **Lecture 3a & 3b:** Performance Measurement, Transmission Delay, Multiplexing, Queuing, and Circuit vs.Packet Switching.
-    
-      
-    
-
-Here are the 30 high-probability questions for Week 1 based strictly on your notes.
-
-  
-
-WEEK 1 — Introduction, Network Topologies, and Performance
-
-  
-
-Q1. What was the first ever message sent over the ARPANET in October 1969? A. hello B. login C. connect D.start Correct answer: B Explanation: The first ARPANET connection was established between UCLA and SRI on October 29, 1969, and the first message sent over the internet was "login". Exam takeaway: "login" was the first message sent over ARPANET.
-
-  
-
-Q2. Which organization was tasked with designing the interfacing processors for ARPANET in 1968? A. IBM B.Digital Equipment Corporation C. Bolt Beranek and Newman (BBN) D. Xerox Correct answer: C Explanation:In 1968, Bolt Beranek and Newman (BBN) was tasked to design the interfacing processors for ARPANET.Exam takeaway: BBN designed the ARPANET interfacing processors.
-
-  
-
-Q3. What year was the ARPANET officially decommissioned? A. 1983 B. 1986 C. 1990 D. 1995 Correct answer: C Explanation: NSFNET began to supersede ARPANET in 1986, and ARPANET was officially decommissioned on February 28, 1990. Exam takeaway: ARPANET decommissioned in 1990; transitioned to TCP/IP earlier in 1983.
-
-  
-
-Q4. Which protocol did ARPANET use before switching to TCP/IP in 1983? A. DECnet B. Systems Network Architecture (SNA) C. Network Control Protocol (NCP) D. Xerox Network Systems (XNS) Correct answer: C Explanation: ARPANET originally used Network Control Protocol (NCP), which was more monolithic, before transitioning to TCP/IP in 1983. Exam takeaway: NCP was the predecessor to TCP/IP on ARPANET.
-
-  
-
-Q5. Which of the following is NOT a defined category of Request for Comments (RFCs)? A. Standards B.Experimental C. Informational D. Confidential Correct answer: D Explanation: The types of RFCs include Standards, Experimental, Informational, and Historical. Confidential is not a category of RFC. Exam takeaway:RFC types are Standards, Experimental, Informational, and Historical.
-
-  
-
-Q6. In the 7-layer OSI Reference Model (standardized in 1984), which layer sits immediately below the Transport layer? A. Session B. Network C. Data Link D. Presentation Correct answer: B Explanation: The OSI model layers from bottom to top are: Physical, Data Link, Network, Transport, Session, Presentation,Application. Exam takeaway: Network layer is directly below the Transport layer.
-
-  
-
-Q7. In a Digital Subscriber Line (DSL) connection, what frequency range is allocated for downstream data? A.0 - 4 KHz B. 4 - 50 KHz C. 50 KHz - 1 MHz D. 1 MHz - 10 MHz Correct answer: C Explanation: Existing phone lines use 0-4 KHz for phone, 4-50 KHz for upstream data, and 50 KHz-1 MHz for downstream data. Exam takeaway: DSL downstream data uses the 50 KHz - 1 MHz frequency band.
-
-  
-
-Q8. Which of the following devices is located at the central office in a DSL access network? A. Cable Modem Termination System (CMTS) B. Digital Subscriber Line Access Multiplexer (DSLAM) C. Optical Line Terminator (OLT) D. Optical Network Terminal (ONT) Correct answer: B Explanation: In a DSL network, the DSLAM (Digital Subscriber Line Access Multiplexer) is placed at the central office to connect user lines to the Internet and telephone network. Exam takeaway: DSL uses DSLAM at the central office.
-
-  
-
-Q9. In a Fiber To The Home (FTTH) network, what component is installed at the customer's premises? A. OLT B. CMTS C. ONT D. DSLAM Correct answer: C Explanation: The Optical Network Terminal (ONT) or Optical Modem is placed at the home/termination point, while the Optical Line Terminator (OLT) is at the central office.Exam takeaway: ONT is at the user's home; OLT is at the central office.
-
-  
-
-Q10. Select ALL correct options regarding physical transmission media. A. Coaxial cable is an unguided medium. B. Twisted pair cables can be unshielded or shielded. C. Terrestrial radio channels are an example of guided media. D. Fiber optic cables use light to transmit data. Correct answer: B, D Explanation: Twisted pair (UTP/STP), coaxial, and fiber optics are guided media. Radio channels are unguided. Exam takeaway: Guided media = wires/cables; Unguided media = wireless/radio.
-
-  
-
-Q11. Which network topology limits scaling because it relies on 1 expensive link and N cheap links, resulting in inefficient bandwidth use? A. Ring B. Mesh C. Star D. Bus Correct answer: D Explanation: The Bus architecture consists of 1 expensive link and N cheap links, relying on broadcast and MAC, which makes it inefficient in bandwidth use as N increases. Exam takeaway: Bus topology scaling is limited by inefficient bandwidth sharing on a single common link.
-
-  
-
-Q12. Which topology is highly inefficient in terms of the number of links required, needing N(N-1)/2 links for N users? A. Mesh B. Star C. Ring D. Direct Point-to-Point (Fully connected) Correct answer: A, D Explanation:Direct connectivity (a full mesh) between N users requires N(N-1)/2 links, which does not scale efficiently.(Both A and D are technically correct based on the concepts, but "Mesh" is the standard term). Exam takeaway: Full mesh requires N(N-1)/2 links.
-
-  
-
-Q13. In a packet-switched network, when multiple packets arrive at a router for the same output link and the link is already busy, what happens? A. The router drops the packets immediately. B. The router queues the packets in a buffer. C. The router sends them back to the source. D. The router increases the transmission rate. Correct answer: B Explanation: Due to statistical multiplexing, packets are held in a queue if the output link is currently transmitting another packet. If the queue becomes completely full, packets are then dropped.Exam takeaway: Packets queue up at routers before transmission; dropping only occurs when the queue is full.
-
-  
-
-Q14. What is the correct formula for calculating the transmission delay ($d_{trans}$) for a single packet of length L over a link with transmission rate R? A. R / L B. L / R C. L * R D. N * (L / R) Correct answer: B Explanation: The transmission delay for a single packet over a single link is simply Length (bits) divided by Rate (bits per second), or L/R. Exam takeaway: Transmission delay = L / R.
-
-  
-
-Q15. If a single packet is transmitted across N consecutive links (i.e., N hops) and each link has a transmission rate R, what is the total transmission delay? A. (N-1) * (L / R) B. N * (L / R) C. (N+1) * (L / R) D. (L / R)^N Correct answer: B Explanation: For one packet across N links, the total transmission delay is N * (L/R),assuming zero propagation, processing, or queuing delays. Exam takeaway: 1 packet over N hops takes N * (L/R).
-
-  
-
-Q16. What is the total transmission delay for P packets traveling over N hops, assuming all links have the same rate R and packet size L? A. (N * P) * (L / R) B. (N + P - 1) * (L / R) C. (N + P) * (L / R) D. P * (N - 1) * (L / R) Correct answer: B Explanation: When sending multiple packets, they are pipelined. The first packet takes N*(L/R) to arrive, and each subsequent (P-1) packet arrives every (L/R) seconds. Total time = N*(L/R) + (P-1)*(L/R) = (N + P - 1) * (L/R). Exam takeaway: Pipelined packet delay formula is $d_{total\_trans} = (N + P - 1) \times \frac{L}{R}$.
-
-  
-
-Q17. Suppose 10 packets are transmitted across 3 hops. Each packet takes 1 ms to transmit over a link ($L/R = 1$ ms). What is the total transmission delay? A. 13 ms B. 12 ms C. 30 ms D. 10 ms Correct answer: B Explanation: Using the formula $(N + P - 1) \times (L / R)$, we get $(3 + 10 - 1) \times 1 \text{ ms} = 12 \text{ ms}$. Exam takeaway: Apply the pipelining formula directly to save time on calculation questions.
-
-  
-
-Q18. A file of 640,000 bits must be transmitted over a circuit-switched network. The network uses Time Division Multiplexing (TDM) with 24 slots, and the total link rate is 1.536 Mbps. If the connection setup time is 500 msec, how long does it take to completely send the file? A. 10 seconds B. 10.5 seconds C. 5.5 seconds D.11 seconds Correct answer: B Explanation: The rate per user is $1.536 \text{ Mbps} / 24 = 64,000 \text{ bps}$.Transmission time for the data is $L / R = 640,000 / 64,000 = 10 \text{ seconds}$. Total time = Setup Time + Transmission Time = $0.5 \text{ s} + 10 \text{ s} = 10.5 \text{ seconds}$. Exam takeaway: For circuit switching,don't forget to add the connection setup time to the data transmission time!
-
-  
-
-Q19. In a packet-switching scenario, a 100 Mbps link is shared by users who each require 25 Mbps when active, but they only transmit 10% of the time. Which formula correctly represents the probability that exactly ONE specific user out of 30 total users is transmitting while the other 29 are not? A. $0.1 \times (0.9)^{30}$ B.$0.1 \times (0.9)^{29}$ C. $0.9 \times (0.1)^{29}$ D. $(0.1)^{30}$ Correct answer: B Explanation: The probability that a specific user is transmitting is $p=0.1$. The probability that the other $N-1$ users are NOT transmitting is $(1-p)^{N-1} = (0.9)^{29}$. Therefore, the probability is $0.1 \times (0.9)^{29}$. Exam takeaway:The probability of exactly one specific user transmitting is $p \times (1-p)^{N-1}$.
-
-  
-
-Q20. Consider a 100 Mbps circuit-switched link. If each user requires a dedicated 25 Mbps, what is the absolute maximum number of users that can be supported simultaneously? A. 4 users B. 5 users C. 25 users D. 100 users Correct answer: A Explanation: Circuit switching reserves bandwidth statically. $N_{cs} = C / r = 100 \text{ Mbps} / 25 \text{ Mbps} = 4 \text{ users}$. Exam takeaway: Circuit switching cannot oversubscribe bandwidth; capacity strictly equals Link Rate / User Rate.
-
-  
-
-Q21. Which private networking architecture was introduced by Digital Equipment Corporation in 1975? A. SNA B. DECnet C. XNS D. BITNET Correct answer: B Explanation: DECnet was introduced by Digital Equipment Corporation in 1975, while SNA was by IBM in 1974, and XNS by Xerox in 1977. Exam takeaway: DECnet = Digital Equipment Corporation (1975).
-
-  
-
-Q22. Select ALL statements that are true regarding Packet Switching. A. It eliminates the need for connection setup before sending data. B. It allocates dedicated frequency bands to individual users. C. It allows more users to share a network if users are "bursty" (idle most of the time). D. It relies on routing tables/forwarding tables to direct packets. Correct answer: A, C, D Explanation: Packet switching does not require connection setup, allows statistical multiplexing for bursty users, and uses forwarding tables. Allocating dedicated frequency bands (FDM) is a characteristic of Circuit Switching. Exam takeaway: Packet switching handles bursty traffic better than circuit switching by eliminating dedicated resource allocation.
-
-  
-
-Q23. Which multiplexing technique divides the transmission capacity of a link into distinct frequency bands,assigning each band to a different circuit? A. Time Division Multiplexing (TDM) B. Frequency Division Multiplexing (FDM) C. Statistical Multiplexing D. Code Division Multiplexing Correct answer: B Explanation:Frequency Division Multiplexing (FDM) divides the link by frequencies, giving each circuit its own band. Exam takeaway: FDM separates signals by frequency; TDM separates them by time slots.
-
-  
-
-Q24. In the context of a network protocol, what is its primary purpose? A. To physically connect two hardware devices. B. To define the format, order of messages sent and received, and actions taken on message transmission or receipt. C. To prevent all packet collisions on a bus topology. D. To convert analog signals to digital signals. Correct answer: B Explanation: A protocol dictates the rules of communication, including message formats, sequencing, and the actions taken upon sending or receiving data (as shown in the Human vs. Computer Interaction Protocol examples). Exam takeaway: Protocols standardize the format and order of messages exchanged between entities.
-
-  
-
-Q25. What is the fundamental difference between an Enterprise Network and a Home Network based on the provided topological diagrams? A. Enterprise networks solely rely on DSL modems. B. Enterprise networks typically utilize institutional routers and ethernet switches with high-speed local links (e.g., 1 Gbps) before connecting to an ISP. C. Home networks require national ISPs, while enterprise networks bypass ISPs entirely.D. Enterprise networks only use wireless connections. Correct answer: B Explanation: The notes show enterprise networks connecting numerous clients to an ethernet switch at 1 Gbps, which connects to an institutional router, and then to an ISP. Home networks typically connect directly to a local ISP via a modem (Cable/DSL). Exam takeaway: Enterprise networks use internal institutional routers and switches to aggregate high-speed local traffic.
-
-  
-
-Q26. Which routing component holds the mapping between destination IP addresses and the appropriate outgoing interfaces? A. DSLAM B. Forwarding Table C. Optical Splitter D. MAC Table Correct answer: B Explanation: In packet switching, routers use a "Forwarding Table" that maps Destination IPs to the correct Outgoing Interface. Exam takeaway: Routers direct packets using Forwarding Tables.
-
-  
-
-Q27. True or False: In a purely point-to-point direct connection between exactly two computers, complex addressing and routing protocols are strictly necessary. A. True B. False Correct answer: B Explanation: As stated in the notes, in a direct Point-to-Point configuration between two devices, "we do not need addressing,routing, protocol, etc. Physical layer: coding, modulation, etc." Exam takeaway: Point-to-point links between just two devices do not require addressing or routing.
-
-  
-
-Q28. What does "BITNET", the private network launched in 1981, stand for? A. Basic Internet Transfer Network B. Because It's Time Network C. Broadband Interconnected Technology Network D. Binary Integrated Transmission Network Correct answer: B Explanation: BITNET stands for "Because It's Time Network" (1981).Exam takeaway: BITNET = Because It's Time Network.
-
-  
-
-Q29. What is the transmission speed of an OC-12 backbone link? A. 51.84 Mbit/s B. 155.52 Mbit/s C. 622.08 Mbit/s D. 2488.32 Mbit/s Correct answer: C Explanation: According to the backbone speed table, OC-1 is 51.84 Mbps, OC-3 is 155.52 Mbps, and OC-12 is 622.08 Mbps. Exam takeaway: OC-12 speed is 622.08 Mbit/s.
-
-  
-
-Q30. Why is the "Mesh" topology considered inefficient for a large number of hosts? A. It relies on a single central switch, creating a single point of failure. B. It causes massive packet collisions. C. It requires an excessive number of physical links to connect all nodes directly to each other. D. It forces all packets to travel in a circle, increasing delay. Correct answer: C Explanation: A full mesh requires every computer to connect directly to every other computer, leading to an inefficient $N(N-1)/2$ number of links, making it unscalable.Exam takeaway: Mesh topology scales poorly due to wiring complexity/link count.
-
-  
-
-Please let me know when you are ready, and simply type **"NEXT WEEK"** to proceed with Week 2!
+HIGH PRIORITY: Must-know questions and concepts
+
+Question 1
+What was the first ever message sent over the ARPANET in October 1969?
+A. hello
+B. login
+C. init
+D. start
+Correct answer: B
+Explanation: The first message ever transmitted over the ARPANET was "login", sent from UCLA to the Stanford Research Institute (SRI) on October 29, 1969.
+Why the other options are incorrect: Options A, C, and D are historically incorrect placeholder words. "login" is explicitly documented in the lecture notes as the first message.
+Important concept or formula to remember: ARPANET's first connection was between UCLA and SRI in 1969.
+One possible variation of the question: Which two institutions formed the first ARPANET connection? (Answer: UCLA and SRI).
+
+Question 2
+In the context of ADSL (Asymmetric Digital Subscriber Line), which frequency band is allocated for upstream data?
+A. 0 - 4 KHz
+B. 4 KHz - 50 KHz
+C. 50 KHz - 1 MHz
+D. 1 MHz - 10 MHz
+Correct answer: B
+Explanation: In ADSL, the existing phone line frequency is divided into three bands: 0-4 KHz for standard telephone voice, 4-50 KHz for upstream data, and 50 KHz-1 MHz for downstream data.
+Why the other options are incorrect: Option A is for traditional voice/phone. Option C is for downstream data. Option D is beyond the standard ADSL frequency bands discussed in the lecture.
+Important concept or formula to remember: ADSL is asymmetric, meaning it allocates a much wider frequency band (50 KHz to 1 MHz) for downstream data compared to upstream data (4 KHz to 50 KHz) because users typically download more than they upload.
+One possible variation of the question: What frequency range is reserved for traditional voice calls on an ADSL line? (Answer: 0 to 4 KHz).
+
+Question 3
+Which piece of equipment is located at the central office of the telephone network to separate voice and data signals for DSL users?
+A. CMTS
+B. Splitter
+C. DSLAM
+D. ONT
+Correct answer: C
+Explanation: The DSLAM (Digital Subscriber Line Access Multiplexer) is located at the telephone company's central office. It aggregates multiple DSL subscriber lines and separates the voice and data traffic.
+Why the other options are incorrect: A Splitter is typically located at the user's home. CMTS is used in Cable internet, not DSL. ONT is used in Fiber-to-the-Home (FTTH) networks.
+Important concept or formula to remember: DSLAM connects DSL users to the wider Internet at the ISP's central office.
+One possible variation of the question: Where is the DSLAM located in a DSL network architecture? (Answer: Central Office).
+
+Question 4
+What is the formula for the total transmission delay when sending P packets over a path with N hops (routers), assuming all packets have length L and all links have transmission rate R?
+A. N * (L / R)
+B. (N + P) * (L / R)
+C. (N + P - 1) * (L / R)
+D. (N * P) * (L / R)
+Correct answer: C
+Explanation: In a store-and-forward packet-switched network, the first packet takes N * (L/R) time to reach the destination. The remaining (P - 1) packets follow right behind it, arriving one after another, each adding (L/R) time. Thus, the total time is N*(L/R) + (P-1)*(L/R) = (N + P - 1) * (L / R).
+Why the other options are incorrect: Option A is the delay for a single packet (P=1). Option B incorrectly adds an extra packet delay. Option D incorrectly assumes packets cannot be pipelined and must be sent strictly sequentially after the previous one arrives.
+Important concept or formula to remember: Total Transmission Delay = (N + P - 1) * (L / R).
+One possible variation of the question: What is the transmission delay for a single packet traversing N hops? (Answer: N * (L/R)).
+
+Question 5
+If a network has 3 hops (N=3), you are sending 10 packets (P=10), and each packet takes 1 ms to transmit (L/R = 1 ms), what is the total transmission delay?
+A. 10 ms
+B. 12 ms
+C. 13 ms
+D. 30 ms
+Correct answer: B
+Explanation: Using the pipelining transmission delay formula: d_total = (N + P - 1) * (L / R). Substituting the given values: d_total = (3 + 10 - 1) * 1 ms = 12 * 1 ms = 12 ms.
+Why the other options are incorrect: 10 ms would be the time to transmit 10 packets over a single hop. 13 ms incorrectly skips subtracting 1. 30 ms incorrectly assumes no pipelining (10 packets taking 3 ms each sequentially).
+Important concept or formula to remember: Packet switching allows pipelining. While the first packet is on link 2, the second packet can be on link 1.
+One possible variation of the question: Calculate the total delay for 5 hops and 5 packets where L/R = 2 ms. (Answer: (5+5-1)*2 = 18 ms).
+
+Question 6
+In the context of Fiber-to-the-Home (FTTH) networks, what does OLT stand for?
+A. Optical Line Terminator
+B. Optical Link Transmitter
+C. Optical Local Translator
+D. Optical Line Transmitter
+Correct answer: A
+Explanation: OLT stands for Optical Line Terminator. It is the endpoint hardware located at the central office in a passive optical network (PON).
+Why the other options are incorrect: Options B, C, and D are fabricated distractors that sound plausible but are technically incorrect.
+Important concept or formula to remember: In FTTH, the OLT sits at the central office, while the ONT (Optical Network Terminal) sits at the user's home.
+One possible variation of the question: What device is placed at the user's home in an FTTH architecture? (Answer: ONT).
+
+Question 7
+According to the provided lecture slides, what is the data rate (speed) of an OC-1 optical cable link?
+A. 1.544 Mbit/s
+B. 51.84 Mbit/s
+C. 155.52 Mbit/s
+D. 622.08 Mbit/s
+Correct answer: B
+Explanation: The lecture clearly specifies that the base speed for an Optical Carrier (OC-1) link is 51.84 Mbit/s.
+Why the other options are incorrect: 1.544 Mbps is the speed of a T1 line. 155.52 Mbps is OC-3. 622.08 Mbps is OC-12.
+Important concept or formula to remember: Optical Carrier (OC) speeds are multiples of the base OC-1 speed (51.84 Mbps). For example, OC-3 is 3 * 51.84 = 155.52 Mbps.
+One possible variation of the question: What is the speed of an OC-3 link? (Answer: 155.52 Mbit/s).
+
+Question 8
+What was the primary reason ARPANET switched its core protocols in 1983?
+A. The original Network Control Protocol (NCP) could not handle wireless networks.
+B. NCP was too monolithic and could not support a uniform inter-network structure.
+C. The National Science Foundation mandated a switch to Ethernet.
+D. The military required a proprietary protocol for encryption.
+Correct answer: B
+Explanation: ARPANET originally used Network Control Protocol (NCP), which was monolithic and handled file transfers and connections together. It was inefficient for a diverse "network of networks." In 1983, ARPANET officially switched to TCP/IP to support uniform network intercommunication.
+Why the other options are incorrect: Wireless handling (A), NSF mandates (C), and military encryption (D) were not the fundamental architectural reasons for moving from NCP to the layered TCP/IP model.
+Important concept or formula to remember: ARPANET switched from NCP to TCP/IP on January 1, 1983, to allow for scalable inter-networking.
+One possible variation of the question: Which protocol did ARPANET use before switching to TCP/IP? (Answer: Network Control Protocol / NCP).
+
+Question 9
+In an enterprise network architecture, what device typically connects the internal Ethernet switch to the external Internet Service Provider (ISP)?
+A. Digital Subscriber Line Access Multiplexer
+B. Institutional router
+C. Optical Network Terminal
+D. Cable Modem Termination System
+Correct answer: B
+Explanation: In an enterprise network, local machines connect to an Ethernet switch, which then connects to an Institutional Router. This router handles routing packets between the internal enterprise network and the external ISP.
+Why the other options are incorrect: DSLAM is for DSL. ONT is for FTTH. CMTS is for Cable internet.
+Important concept or formula to remember: The institutional router acts as the gateway between the local enterprise network (LAN) and the wide area network (WAN/ISP).
+One possible variation of the question: What device aggregates local host connections within an enterprise network before sending them to the router? (Answer: Ethernet switch).
+
+Question 10
+Which of the following describes the "Store-and-Forward" mechanism used in packet-switched networks?
+A. A router must receive the entire packet before it can begin transmitting it to the next link.
+B. A router splits the packet into smaller bits and forwards them instantly.
+C. A router stores the packet permanently in a database before routing.
+D. A router establishes a dedicated path before storing and forwarding the data.
+Correct answer: A
+Explanation: In packet switching, the store-and-forward mechanism means that an intermediate router must receive all the bits of a packet (store it) before it can begin transmitting the first bit onto the outbound link (forward it).
+Why the other options are incorrect: Option B describes cut-through switching. Option C is incorrect because storage is temporary in RAM/buffers, not a permanent database. Option D describes circuit switching, not packet switching.
+Important concept or formula to remember: Store-and-forward causes a transmission delay of L/R at every router.
+One possible variation of the question: Why does packet switching introduce queuing delays? (Answer: Because packets must be stored in a buffer while waiting for the output link to become available).
+
+MEDIUM PRIORITY: Important supporting concepts
+
+Question 11
+What is the primary function of a forwarding table in a packet-switched network?
+A. To convert analog voice signals into digital packets.
+B. To map a packet's destination IP address to the appropriate outgoing interface.
+C. To reserve a dedicated circuit between the source and destination.
+D. To resolve domain names into IP addresses.
+Correct answer: B
+Explanation: A forwarding table in a router looks at the destination IP address of an incoming packet and uses it to determine which outgoing interface (or link) the packet should be sent on to reach its destination.
+Why the other options are incorrect: Option A describes a modem/codec. Option C describes circuit switching. Option D describes the Domain Name System (DNS).
+Important concept or formula to remember: Routers use destination IPs and forwarding tables to independently route packets in a connectionless network.
+One possible variation of the question: How does a router determine where to send an incoming packet? (Answer: By consulting its forwarding table).
+
+Question 12
+Which topology is described as having one expensive link and N cheap links, but is inefficient in bandwidth use due to collisions and broadcast nature?
+A. Star Topology
+B. Ring Topology
+C. Mesh Topology
+D. Bus Topology
+Correct answer: D
+Explanation: A Bus topology uses a single shared communication link (the "expensive" backbone) connected to multiple devices via cheap links. It is inefficient because it relies on broadcasting, and if multiple devices transmit simultaneously, collisions occur, wasting bandwidth.
+Why the other options are incorrect: Star topology relies on a central switch. Mesh topology uses many expensive links (O(N^2)). Ring topology passes data sequentially, not via a single shared broadcast bus.
+Important concept or formula to remember: Bus topologies suffer from collision domains and do not scale well as the number of nodes increases.
+One possible variation of the question: Which topology requires O(N^2) links to directly connect N computers? (Answer: Mesh Topology).
+
+Question 13
+Which organization published the first Request for Comments (RFC 1) titled "Host Software" in 1969?
+A. IEEE
+B. IETF
+C. Network Working Group
+D. ISO
+Correct answer: C
+Explanation: The first RFC, titled "Host Software," was authored by Steve Crocker on behalf of the Network Working Group in April 1969.
+Why the other options are incorrect: While the IETF manages RFCs today, in 1969 it was the Network Working Group. IEEE and ISO are separate standards organizations.
+Important concept or formula to remember: RFCs are the foundational documents of the Internet, originating from early ARPANET researchers.
+One possible variation of the question: Who authored the first RFC in 1969? (Answer: Steve Crocker).
+
+Question 14
+Which of the following is NOT one of the four categories of RFCs mentioned in the lectures?
+A. Standards
+B. Experimental
+C. Informational
+D. Proprietary
+Correct answer: D
+Explanation: The lecture explicitly lists the types of RFCs as: Standards, Experimental, Informational, and Historical. "Proprietary" is not a recognized category of RFCs.
+Why the other options are incorrect: Options A, B, and C are true categories of RFCs.
+Important concept or formula to remember: RFCs are open documents; they do not standardize closed, proprietary systems.
+One possible variation of the question: Which RFC category is used to document obsolete or historical protocols? (Answer: Historical).
+
+Question 15
+In a circuit-switched network, multiplexing is primarily achieved using which of the following techniques?
+Select ALL correct options.
+A. CSMA/CD (Carrier Sense Multiple Access with Collision Detection)
+B. FDM (Frequency Division Multiplexing)
+C. TDM (Time Division Multiplexing)
+D. Store-and-Forward Multiplexing
+Correct answer: B, C
+Explanation: Circuit switching allows multiple connections to share a single physical link using either Frequency Division Multiplexing (FDM), where the link's spectrum is divided into frequency bands, or Time Division Multiplexing (TDM), where time is divided into frames and slots.
+Why the other options are incorrect: CSMA/CD is used in shared medium packet networks (like early Ethernet). Store-and-forward is a packet-switching concept.
+Important concept or formula to remember: Circuit switching guarantees bandwidth by reserving physical resources (time slots or frequency bands) for the duration of the connection.
+One possible variation of the question: In which multiplexing technique is the link's bandwidth divided into distinct frequency bands? (Answer: FDM).
+
+Question 16
+What causes packet loss at an intermediate router in a packet-switched network?
+A. When the transmission rate of the router exceeds the speed of light.
+B. When the router's forwarding table becomes corrupted.
+C. When the arrival rate of packets exceeds the outgoing link capacity and the router's buffer queue becomes full.
+D. When the packets are too small for the Maximum Transmission Unit (MTU).
+Correct answer: C
+Explanation: If multiple packets arrive at a router simultaneously and need to be forwarded over the same output link, they are placed in a queue (buffer). If the queue becomes completely full, any newly arriving packets will be dropped, resulting in packet loss.
+Why the other options are incorrect: The speed of light dictates propagation delay, not loss. Forwarding table corruption causes misrouting, not typical congestion loss. Small packets do not cause drops (oversized packets might require fragmentation).
+Important concept or formula to remember: Packet loss and queuing delay occur when Arrival Rate > Transmission Rate over a sustained period, filling the buffer.
+One possible variation of the question: What happens when a router's buffer is full and a new packet arrives? (Answer: The packet is dropped).
+
+Question 17
+Which of the following is considered an "Unguided" transmission medium?
+A. Twisted Pair Cable
+B. Coaxial Cable
+C. Terrestrial Radio Channels
+D. Fiber Optic Cable
+Correct answer: C
+Explanation: Transmission media are broadly classified into Guided (wires/cables that physically guide the signal) and Unguided (wireless transmission through the air/vacuum). Terrestrial radio channels transmit electromagnetically through the air, making them unguided.
+Why the other options are incorrect: Twisted pair, Coaxial, and Fiber Optic cables physically constrain and guide the signal, so they are Guided media.
+Important concept or formula to remember: Guided = Cables/Wires. Unguided = Wireless/Radio.
+One possible variation of the question: Provide an example of a guided transmission medium. (Answer: Twisted Pair, Coaxial, or Fiber).
+
+Question 18
+According to the OSI Reference Model, which layer is positioned directly above the Transport layer?
+A. Network
+B. Session
+C. Data Link
+D. Application
+Correct answer: B
+Explanation: The OSI model consists of 7 layers in order from bottom to top: Physical, Data Link, Network, Transport, Session, Presentation, Application. The layer directly above Transport is the Session layer.
+Why the other options are incorrect: Network is below Transport. Data Link is below Network. Application is at the very top, above Presentation.
+Important concept or formula to remember: Please Do Not Throw Sausage Pizza Away (Physical, Data Link, Network, Transport, Session, Presentation, Application).
+One possible variation of the question: In the OSI model, how many layers are defined? (Answer: 7).
+
+Question 19
+When connecting N computers directly to each other in a full mesh topology, what is the primary factor that limits its scalability?
+A. It causes too many data collisions.
+B. It is inefficient in terms of the number of links required.
+C. It requires a highly complex central router.
+D. It relies entirely on broadcast communication.
+Correct answer: B
+Explanation: A full mesh topology requires every computer to have a direct link to every other computer. The number of links required is N(N-1)/2. As N grows, the number of links grows quadratically, making it incredibly expensive and physically inefficient to scale.
+Why the other options are incorrect: Mesh prevents collisions because links are dedicated. It does not use a central router (that's a Star topology). It relies on point-to-point, not broadcast communication.
+Important concept or formula to remember: Direct full-mesh connectivity requires O(N^2) links and does not scale for large networks.
+One possible variation of the question: What topology uses a central node (like a switch) to connect all computers indirectly? (Answer: Star Topology).
+
+Question 20
+Which private network architecture was introduced by IBM in 1974?
+A. DECnet
+B. XNS
+C. BITNET
+D. SNA
+Correct answer: D
+Explanation: The lecture notes detail the history of private networks, specifically mentioning that SNA (Systems Network Architecture) was introduced by IBM in 1974.
+Why the other options are incorrect: DECnet was introduced by Digital Equipment Corporation in 1975. XNS was Xerox Network Systems (1977). BITNET was introduced in 1981.
+Important concept or formula to remember: Before TCP/IP became the universal standard, companies created proprietary networking architectures (like IBM's SNA).
+One possible variation of the question: Which networking architecture was introduced by Digital Equipment Corporation in 1975? (Answer: DECnet).
+
+CHALLENGING: Tricky questions, numerical problems, and conceptual traps
+
+Question 21
+A file of 640,000 bits must be transmitted from Host A to Host B over a circuit-switched network. All links use TDM with 24 slots and have a total link bit rate of 1.536 Mbps. It takes 500 msec to establish the end-to-end circuit before transmission begins. How long does it take to send the entire file?
+A. 10.0 seconds
+B. 10.5 seconds
+C. 10.9 seconds
+D. 12.5 seconds
+Correct answer: B
+Explanation: 
+Step 1: Calculate the transmission rate per circuit (r). 
+Total rate R = 1.536 Mbps = 1,536,000 bps. 
+Since TDM divides this into 24 slots, the rate per user r = 1,536,000 / 24 = 64,000 bps (64 kbps).
+Step 2: Calculate transmission time (d_trans). 
+File size L = 640,000 bits. 
+d_trans = L / r = 640,000 / 64,000 = 10 seconds.
+Step 3: Calculate total time. 
+T_total = Setup Time + d_trans = 0.5 s + 10 s = 10.5 seconds.
+Why the other options are incorrect: 10.0 seconds forgets to add the 500 ms connection setup time. The other options result from math errors.
+Important concept or formula to remember: In circuit switching, T_total = Setup Time + (Data Size / Rate per Circuit).
+One possible variation of the question: If the TDM frame had 32 slots instead of 24 on a 2.048 Mbps link, what would the rate per user be? (Answer: 64 kbps).
+
+Question 22
+A network link has a capacity of 100 Mbps. Users on this network require 25 Mbps when transmitting. How many maximum users can be supported simultaneously if the network uses strictly Circuit Switching?
+A. 4 users
+B. 5 users
+C. 10 users
+D. Unlimited users
+Correct answer: A
+Explanation: In circuit switching, bandwidth is strictly reserved for the duration of the connection, whether the user is actively transmitting data or not. 
+Formula: N_cs = C / r 
+N_cs = 100 Mbps / 25 Mbps = 4 users.
+Why the other options are incorrect: Even if users only transmit 10% of the time, circuit switching requires a hard reservation of 25 Mbps per user. Therefore, it cannot support more than 4 users.
+Important concept or formula to remember: Circuit switching limits the number of users to exactly Total Capacity / Required Bandwidth per User.
+One possible variation of the question: How does packet switching differ in this scenario? (Answer: Packet switching allows more than 4 users to share the link through statistical multiplexing, assuming they do not all transmit at once).
+
+Question 23
+Suppose there are N=30 users sharing a link in a packet-switched network. Each user transmits data only 10% of the time (p = 0.1). What is the probability that exactly ONE specific given user is transmitting, and the other 29 users are NOT transmitting?
+A. 0.1
+B. 0.1 * (0.9)^30
+C. 0.1 * (0.9)^29
+D. 30 * (0.1) * (0.9)^29
+Correct answer: C
+Explanation: The probability of a specific user transmitting is p = 0.1. The probability of a user NOT transmitting is (1-p) = 0.9. 
+Because we are looking at ONE specific user transmitting and the OTHER 29 users not transmitting, the formula is: P = p * (1-p)^(N-1). 
+Substituting the values: P = 0.1 * (0.9)^29.
+Why the other options are incorrect: Option A ignores the state of the other 29 users. Option B uses ^30 instead of ^29. Option D calculates the probability that ANY ONE user (out of the 30) is transmitting (using the binomial coefficient), but the question specifically asked for "a given (specific) user".
+Important concept or formula to remember: The probability of a specific user transmitting and the rest being silent is p * (1-p)^(N-1). 
+One possible variation of the question: What is the probability that NONE of the 30 users are transmitting? (Answer: (0.9)^30).
+
+Question 24
+Which of the following best describes the difference in how connection state is managed between circuit switching and packet switching?
+A. Packet switching maintains dedicated connection state across all routers; circuit switching is stateless.
+B. Circuit switching requires a dedicated connection setup phase before data transfer; packet switching routes packets independently without prior connection setup.
+C. Circuit switching uses IP addresses for routing; packet switching uses MAC addresses.
+D. Both methods require a dedicated setup phase, but packet switching requires less bandwidth.
+Correct answer: B
+Explanation: Circuit switching requires a dedicated path to be established (setup time) before any data is sent. Packet switching is connectionless at the network layer; it routes each packet independently based on destination addresses without any prior setup.
+Why the other options are incorrect: Option A is reversed. Option C is false (packet switching uses IP addresses). Option D is false because packet switching does not require a dedicated setup phase at the network level.
+Important concept or formula to remember: Circuit switching = Connection-oriented (Setup required). Packet switching = Connectionless (Packets routed independently).
+One possible variation of the question: Which switching method guarantees a constant bit rate and zero queuing delays once the connection is established? (Answer: Circuit Switching).
+
+Question 25
+In the context of the OSI model and early network development, what specific problem did the layered architecture approach aim to solve?
+A. The need for faster transmission speeds over copper wires.
+B. The limitation of having only 4 nodes on the ARPANET.
+C. The monolithic nature of early protocols like NCP, which made handling diverse uniform network structures difficult.
+D. The inability to send wireless signals over long distances.
+Correct answer: C
+Explanation: Early ARPANET used the Network Control Protocol (NCP), which was monolithic (handling everything from file transfer to connections). As networks grew, this diversity became an issue. Layering (standardized by ISO starting in 1977 and realized via TCP/IP in 1983) broke network functionalities into modular layers, making the system scalable and easier to manage.
+Why the other options are incorrect: Layering is an architectural software/protocol design concept, not a solution for physical wire speeds (A), wireless transmission (D), or the strict physical limit of ARPANET nodes (B).
+Important concept or formula to remember: Layered architecture provides modularity, allowing independent updates to specific network functions without redesigning the whole system.
+One possible variation of the question: Which protocol replaced NCP in ARPANET to provide a better layered structure? (Answer: TCP/IP).
+
+Question 26
+If a router in a packet-switched network has 3 incoming links each transmitting at 10 Mbps, and 1 outgoing link transmitting at 20 Mbps. If data arrives at maximum capacity from all 3 incoming links simultaneously, what will happen?
+A. The router will increase the outgoing link speed to 30 Mbps.
+B. The router will multiplex the data seamlessly without delay.
+C. Packets will be queued in a buffer, and eventually dropped if the buffer fills up.
+D. The router will compress the packets to fit the 20 Mbps link.
+Correct answer: C
+Explanation: The total incoming rate is 3 * 10 Mbps = 30 Mbps. The outgoing rate is 20 Mbps. Since the arrival rate (30 Mbps) exceeds the transmission rate (20 Mbps), the router must store the excess packets in a queue. Once the queue is full, subsequent packets will be dropped (packet loss).
+Why the other options are incorrect: Routers cannot magically increase physical link speeds (A). Data cannot be multiplexed seamlessly if input > output (B). Routers do not compress network layer packets to solve congestion natively (D).
+Important concept or formula to remember: Queuing delay and packet loss occur when the cumulative arrival rate exceeds the outgoing link capacity.
+One possible variation of the question: What is the term for the temporary storage of packets inside a router when the outgoing link is busy? (Answer: Buffering / Queuing).
+
+Question 27
+An enterprise network utilizes 1 Gbps Ethernet links to connect end-user computers to a central Ethernet switch. The switch connects to an Institutional router, which in turn connects to the ISP. What represents the "Network Edge" in this scenario?
+A. The Institutional router and the ISP's routers.
+B. The Ethernet switch only.
+C. The end-user computers (hosts) generating the application data.
+D. The physical fiber optic cables connecting the enterprise to the ISP.
+Correct answer: C
+Explanation: In computer networking, the "Network Edge" consists of the end systems (hosts, PCs, servers, smart devices) that run the applications. The routers and switches make up the "Network Core".
+Why the other options are incorrect: Routers and switches (A, B) form the network core. Cables (D) are the physical media connecting the elements.
+Important concept or formula to remember: Network Edge = End systems/Hosts. Network Core = Interconnected routers/switches.
+One possible variation of the question: Which of the following devices operates in the Network Core? (Answer: Routers / Switches).
+
+Question 28
+Which of the following statements about Cable Internet Access (HFC) is TRUE based on the provided lecture notes?
+A. It utilizes dedicated twisted-pair copper wires for each individual house to connect to the central office.
+B. It provides symmetric upload and download speeds.
+C. It utilizes a combination of coaxial cable and fiber optic cable, shared among hundreds of homes.
+D. It relies entirely on unguided transmission media.
+Correct answer: C
+Explanation: Cable internet uses a Hybrid Fiber Coax (HFC) architecture. A fiber node connects to the Cable Modem Termination System (CMTS) via fiber, and then coaxial cable is used to connect from the node to hundreds of shared homes.
+Why the other options are incorrect: DSL uses dedicated twisted-pair copper (A). Cable is typically asymmetric (B). Cable uses guided media (C), not unguided (wireless) media (D).
+Important concept or formula to remember: Cable Internet is a shared broadcast medium, meaning bandwidth is shared among neighborhood users, unlike DSL which has a dedicated line to the central office.
+One possible variation of the question: What does HFC stand for in the context of Cable Internet? (Answer: Hybrid Fiber Coax).
+
+Question 29
+A student observes that their web browsing (HTTP) and email (SMTP) traffic can be transported over the same physical network simultaneously. This is possible because:
+A. The network uses circuit switching with separate frequencies for HTTP and SMTP.
+B. The network uses packet switching, where packets from different applications are multiplexed and routed independently.
+C. The network allocates dedicated physical copper wires for each application.
+D. The router drops SMTP packets when HTTP is running.
+Correct answer: B
+Explanation: Packet switching allows statistical multiplexing. Packets from different applications (and different users) share the same physical links on demand, interleaved with one another, without requiring dedicated circuits.
+Why the other options are incorrect: The Internet primarily uses packet switching, not circuit switching (A). Physical wires are not dedicated per application (C). Routers do not arbitrarily drop SMTP for HTTP under normal conditions (D).
+Important concept or formula to remember: Packet switching enables efficient resource sharing (statistical multiplexing) among diverse applications.
+One possible variation of the question: What networking concept allows multiple users' packets to be interleaved over a single shared link? (Answer: Statistical Multiplexing).
+
+Question 30
+If you are designing an Internet of Things (IoT) application to send small, infrequent temperature updates from a sensor to a server, which characteristic of packet switching makes it highly suitable for this task?
+A. It provides a guaranteed, constant bit rate.
+B. It requires a lengthy connection setup phase, ensuring security.
+C. It does not require dedicated connection setup or reserved bandwidth, making it efficient for bursty or infrequent data.
+D. It guarantees that packets will never be dropped.
+Correct answer: C
+Explanation: Packet switching is ideal for bursty, intermittent, or infrequent data transmission because it does not waste resources reserving a dedicated circuit. It just sends the packets into the network when data is ready.
+Why the other options are incorrect: Circuit switching (not packet switching) provides guaranteed bit rates (A). Packet switching is connectionless at the network layer, so it has no setup phase (B). Packet switching does not guarantee delivery; packets can be dropped if queues fill up (D).
+Important concept or formula to remember: Packet switching is highly efficient for "bursty" traffic compared to circuit switching, which wastes reserved bandwidth during idle periods.
+One possible variation of the question: Why might circuit switching be inefficient for web browsing? (Answer: Because web browsing is bursty, and circuit switching wastes bandwidth when the user is reading a page and not transmitting data).
