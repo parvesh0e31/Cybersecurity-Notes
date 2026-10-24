@@ -1,0 +1,266 @@
+{
+  "main": {
+    "id": "f6cb67d3976304d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "c83fc7183f65f3fd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44c6ccce45d4e97f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ethical h/generated question/week_8_nptel_ethical_hacking_mcqs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week_8_nptel_ethical_hacking_mcqs"
+            }
+          },
+          {
+            "id": "e6608ad0973f164b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Ethical h/generated question/week_7_nptel_ethical_hacking_mcqs.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week_7_nptel_ethical_hacking_mcqs"
+            }
+          },
+          {
+            "id": "d494274a390e8bc4",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Ethical h/Assignment/Assignment-ETH-8-SOL-2026.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Assignment-ETH-8-SOL-2026"
+            }
+          },
+          {
+            "id": "40914c4a78f41e1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "computer networks/generated questions/week 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "week 1"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0b785687b2a57993",
+    "type": "split",
+    "children": [
+      {
+        "id": "3fdaf4dd597c976f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45c80aedfa7dc552",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f51c958eac86b2ef",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6a85cb092d22e6b3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 362.83984375
+  },
+  "right": {
+    "id": "f2e6143452a9cdc3",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6f8c25e3a6fa140",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "80772cac3bc72d8d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Ethical h/Assignment/Assignment-ETH-8-SOL-2026.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ff47bf6fe005e80a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Ethical h/Assignment/Assignment-ETH-8-SOL-2026.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2f6b2e9e6567db8f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b2c078b8ec4bbbd9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a8ca7eab26ce789c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Ethical h/Assignment/Assignment-ETH-8-SOL-2026.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "45c80aedfa7dc552",
+  "lastOpenFiles": [
+    "computer networks/generated questions/week 2.md",
+    "computer networks/generated questions/week 1.md",
+    "Ethical h/Assignment/Assignment-ETH-8-SOL-2026.pdf",
+    "computer networks/generated questions",
+    "Ethical h/generated question/week_1_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_12_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_12_nptel_ethical_hacking_mcqs.md.download/week_12_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_12_nptel_ethical_hacking_mcqs.md.download",
+    "Ethical h/Assignment/Assignment-ETH-3-SOL-2026.pdf",
+    "Ethical h/generated question/week_10_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_9_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_2_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_7_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_8_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_5_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_5_nptel_ethical_hacking_mcqs.md.download/week_5_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_5_nptel_ethical_hacking_mcqs.md.download",
+    "Ethical h/generated question/week_11_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_11_nptel_ethical_hacking_mcqs.md.download/week_11_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_11_nptel_ethical_hacking_mcqs.md.download",
+    "Ethical h/generated question/week_6_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_4_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_3_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_7_nptel_ethical_hacking_mcqs.md.download/week_7_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_7_nptel_ethical_hacking_mcqs.md.download",
+    "Ethical h/generated question/week_8_nptel_ethical_hacking_mcqs.md.download/week_8_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_8_nptel_ethical_hacking_mcqs.md.download",
+    "Ethical h/Notes/WEEK-3.pdf",
+    "Ethical h/Notes/WEEK-2.pdf",
+    "Ethical h/generated question/week_6_nptel_ethical_hacking_mcqs.md.download/week_6_nptel_ethical_hacking_mcqs.md",
+    "Ethical h/generated question/week_4_nptel_ethical_hacking_mcqs.md.download/week_4_nptel_ethical_hacking_mcqs.md"
+  ]
+}
