@@ -11,12 +11,14 @@
             "id": "30063d588e86695a",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-12 Assignment.docx.pdf"
+                "file": "TryHackMe Notes/pre security/Windows CLI Basics.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Computer Networks Week-12 Assignment.docx"
+              "icon": "lucide-file",
+              "title": "Windows CLI Basics"
             }
           }
         ]
@@ -81,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.9296875
+    "width": 345.9296875,
+    "collapsed": true
   },
   "right": {
     "id": "a3adb930ad47ca91",
@@ -188,6 +191,11 @@
   },
   "active": "30063d588e86695a",
   "lastOpenFiles": [
+    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-12 Assignment.docx.pdf",
+    "TryHackMe Notes/Untitled.md",
+    "TryHackMe Notes/pre security/Windows CLI Basics.md",
+    "TryHackMe Notes/pre security",
+    "TryHackMe Notes/untitled folder",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-6 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf.download/Computer Networks Week-7 Assignment.docx.pdf",
@@ -195,8 +203,6 @@
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-5 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-4 Assignment.pdf",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-3 Assignment.docx.pdf",
-    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-2 Assignment.docx.pdf",
-    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-1 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/generated questions/week 5.md",
     "Nptel /Nptel /computer networks/generated questions/week 4.md",
     "Nptel /Nptel /computer networks/generated questions/week 3.md",
