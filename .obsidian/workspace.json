@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/Users/parveshyadav/copilot-worktrees/travel insurance comparision system/nobodycallingme-del-congenial-disco/README.md",
+                "file": "ctf notes/01_Linux_Forensics_CTF_Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "01_Linux_Forensics_CTF_Notes"
             }
           }
         ],
@@ -205,11 +205,14 @@
   },
   "active": "196acc341ab06062",
   "lastOpenFiles": [
+    "Guide/resources.pdf",
+    "portswigger notes/enumeration.md",
+    "Untitled.md",
+    "portswigger notes",
+    "file:/Users/parveshyadav/copilot-worktrees/python_project/Travel-insurance/README.md",
     "file:/Users/parveshyadav/copilot-worktrees/scintillation/README.md",
     "TryHackMe Notes/pre security/Windows CLI Basics.md",
     "Dsa Note Points/dsa question id 3.md",
-    "Untitled.md",
-    "Untitled",
     "Dsa Note Points",
     "untitled folder",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-12 Assignment.docx.pdf",
