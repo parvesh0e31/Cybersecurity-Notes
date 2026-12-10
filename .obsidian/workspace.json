@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ctf notes/01_Linux_Forensics_CTF_Notes.md",
-                "mode": "source",
+                "file": "portswigger notes/Authentication/Notes.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01_Linux_Forensics_CTF_Notes"
+              "title": "Notes"
             }
           }
         ],
@@ -78,12 +78,29 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "d913910ed2482cd7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 345.9296875
+    "width": 345.9296875,
+    "collapsed": true
   },
   "right": {
     "id": "a3adb930ad47ca91",
@@ -188,10 +205,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "5fb128ecc0590bd5",
+  "active": "196acc341ab06062",
   "lastOpenFiles": [
-    "Guide/resources.pdf",
+    "portswigger notes/Authentication/Lab-Username enumeration via account lock.md",
+    "portswigger notes/Authentication/Notes.md",
+    "portswigger notes/Authentication",
+    "ctf notes/01_Linux_Forensics_CTF_Notes.md",
     "portswigger notes/enumeration.md",
+    "Guide/resources.pdf",
     "Untitled.md",
     "portswigger notes",
     "file:/Users/parveshyadav/copilot-worktrees/python_project/Travel-insurance/README.md",
@@ -206,8 +227,6 @@
     "TryHackMe Notes/untitled folder",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-6 Assignment.docx.pdf",
-    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf.download/Computer Networks Week-7 Assignment.docx.pdf",
-    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf.download",
     "Nptel /Nptel /computer networks/generated questions/week 5.md",
     "Nptel /Nptel /computer networks/generated questions/week 4.md",
     "Nptel /Nptel /computer networks/generated questions/week 3.md",
