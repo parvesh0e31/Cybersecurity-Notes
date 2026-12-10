@@ -50,27 +50,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8d766878cf321902",
-            "type": "leaf",
-            "state": {
-              "type": "file-explorer",
-              "state": {
-                "sortOrder": "alphabetical",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
-            }
-          },
-          {
             "id": "5fb128ecc0590bd5",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "file:",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -203,7 +188,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "196acc341ab06062",
+  "active": "5fb128ecc0590bd5",
   "lastOpenFiles": [
     "Guide/resources.pdf",
     "portswigger notes/enumeration.md",
