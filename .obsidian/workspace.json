@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dsa Note Points/dsa question id 3.md",
-                "mode": "preview",
+                "file": "TryHackMe Notes/cybersecurity101/Linux Fundamentals.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "dsa question id 3"
+              "title": "Linux Fundamentals"
             }
           },
           {
@@ -35,8 +35,7 @@
               "title": "Notes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -99,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 345.9296875,
-    "collapsed": true
+    "width": 345.9296875
   },
   "right": {
     "id": "a3adb930ad47ca91",
@@ -205,10 +203,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "196acc341ab06062",
+  "active": "30063d588e86695a",
   "lastOpenFiles": [
-    "portswigger notes/Authentication/Lab-Username enumeration via account lock.md",
+    "Dsa Note Points/dsa question id 3.md",
+    "TryHackMe Notes/cybersecurity101/Linux Fundamentals.md",
+    "TryHackMe Notes/cybersecurity101",
     "portswigger notes/Authentication/Notes.md",
+    "portswigger notes/Authentication/Lab-Username enumeration via account lock.md",
     "portswigger notes/Authentication",
     "ctf notes/01_Linux_Forensics_CTF_Notes.md",
     "portswigger notes/enumeration.md",
@@ -218,7 +219,6 @@
     "file:/Users/parveshyadav/copilot-worktrees/python_project/Travel-insurance/README.md",
     "file:/Users/parveshyadav/copilot-worktrees/scintillation/README.md",
     "TryHackMe Notes/pre security/Windows CLI Basics.md",
-    "Dsa Note Points/dsa question id 3.md",
     "Dsa Note Points",
     "untitled folder",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-12 Assignment.docx.pdf",
@@ -226,7 +226,6 @@
     "TryHackMe Notes/pre security",
     "TryHackMe Notes/untitled folder",
     "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-7 Assignment.docx.pdf",
-    "Nptel /Nptel /computer networks/Assignments/Computer Networks Week-6 Assignment.docx.pdf",
     "Nptel /Nptel /computer networks/generated questions/week 5.md",
     "Nptel /Nptel /computer networks/generated questions/week 4.md",
     "Nptel /Nptel /computer networks/generated questions/week 3.md",
