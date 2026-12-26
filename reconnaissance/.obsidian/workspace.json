@@ -57,7 +57,10 @@
               "state": {
                 "file": "Additional Nmap Scanning Options.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Additional Nmap Scanning Options"
@@ -231,7 +234,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "b54e521cc2c24144",
+  "active": "761705c2f44969fa",
   "lastOpenFiles": [
     "Service and Version Detection.md",
     "Additional Nmap Scanning Options.md",
