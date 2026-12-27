@@ -4,35 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "3964dfa4d962a16b",
+        "id": "5007bcc9bf89c3f0",
         "type": "tabs",
         "children": [
           {
-            "id": "30063d588e86695a",
+            "id": "b16dd8282cf9e8a0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TryHackMeWriteups-main/Linux Fundamentals/Other Rooms.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Other Rooms"
-            }
-          },
-          {
-            "id": "196acc341ab06062",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "portswigger notes/Authentication/Notes.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Notes"
+              "title": "New tab"
             }
           }
         ]
@@ -203,13 +185,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "30063d588e86695a",
+  "active": "d913910ed2482cd7",
   "lastOpenFiles": [
+    "portswigger notes/Authentication/Lab3-Brute-forcing a Stay-Logged-In Cookie.md",
+    "portswigger notes/Authentication/Lab1-2FA labs.md",
+    "portswigger notes/Authentication/Lab2-Username enumeration via account lock.md",
+    "portswigger notes/Authentication/Notes.md",
+    "TryHackMeWriteups-main/Linux Fundamentals/Other Rooms.md",
     "TryHackMeWriteups-main/Linux Fundamentals/Linux Strength Training.md",
     "TryHackMeWriteups-main/Linux Fundamentals/Linux Modules.md",
     "TryHackMe Notes/cybersecurity101/TryHackMe Linux Fundamentals Part 2.md",
     "TryHackMeWriteups-main/GRC/Governance & Regulations.md",
-    "TryHackMeWriteups-main/Linux Fundamentals/Other Rooms.md",
     "Untitled.md",
     "TryHackMeWriteups-main/Windows Fundamentals/Windows_Basics.md",
     "TryHackMeWriteups-main/Windows Fundamentals/Windows Command Line.md",
@@ -236,10 +222,6 @@
     "TryHackMeWriteups-main/Web/Web_Application_Basics.md",
     "TryHackMeWriteups-main/Web/Web Security Essentials.md",
     "TryHackMeWriteups-main/Web/Web Application Security.md",
-    "TryHackMeWriteups-main/Web/SQL_Injection.md",
-    "TryHackMeWriteups-main/Web/Other_Rooms.md",
-    "TryHackMeWriteups-main/Web/Broken_Access_Control.md",
-    "TryHackMeWriteups-main/Web Exploitation CTF/UltraTech.md",
-    "TryHackMeWriteups-main/Web Exploitation CTF/Python Playground.md"
+    "TryHackMeWriteups-main/Web/SQL_Injection.md"
   ]
 }
