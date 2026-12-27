@@ -14,10 +14,28 @@
               "type": "empty",
               "state": {},
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Other Rooms"
+            }
+          },
+          {
+            "id": "196acc341ab06062",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "portswigger notes/Authentication/Notes.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Notes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,7 +203,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "d913910ed2482cd7",
+  "active": "196acc341ab06062",
   "lastOpenFiles": [
     "portswigger notes/Authentication/Lab3-Brute-forcing a Stay-Logged-In Cookie.md",
     "portswigger notes/Authentication/Lab1-2FA labs.md",
@@ -222,6 +240,9 @@
     "TryHackMeWriteups-main/Web/Web_Application_Basics.md",
     "TryHackMeWriteups-main/Web/Web Security Essentials.md",
     "TryHackMeWriteups-main/Web/Web Application Security.md",
-    "TryHackMeWriteups-main/Web/SQL_Injection.md"
+    "TryHackMeWriteups-main/Web/SQL_Injection.md",
+    "TryHackMeWriteups-main/Web/Other_Rooms.md",
+    "TryHackMeWriteups-main/Web/Broken_Access_Control.md",
+    "TryHackMeWriteups-main/Web Exploitation CTF/UltraTech.md"
   ]
 }
