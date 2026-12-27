@@ -32,13 +32,17 @@
               "state": {
                 "file": "portswigger notes/Authentication/Notes.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Notes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -206,13 +210,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "30063d588e86695a",
+  "active": "196acc341ab06062",
   "lastOpenFiles": [
+    "TryHackMe Notes/cybersecurity101/TryHackMe Linux Fundamentals Part 2.md",
+    "portswigger notes/Authentication/Notes.md",
     "TryHackMeWriteups-main/GRC/Governance & Regulations.md",
     "TryHackMeWriteups-main/Linux Fundamentals/Linux Strength Training.md",
     "TryHackMeWriteups-main/Linux Fundamentals/Linux Modules.md",
     "TryHackMeWriteups-main/Linux Fundamentals/Other Rooms.md",
-    "TryHackMe Notes/cybersecurity101/TryHackMe Linux Fundamentals Part 2.md",
     "Untitled.md",
     "TryHackMeWriteups-main/Windows Fundamentals/Windows_Basics.md",
     "TryHackMeWriteups-main/Windows Fundamentals/Windows Command Line.md",
@@ -242,7 +247,6 @@
     "TryHackMeWriteups-main/Web/SQL_Injection.md",
     "TryHackMeWriteups-main/Web/Other_Rooms.md",
     "TryHackMeWriteups-main/Web/Broken_Access_Control.md",
-    "TryHackMeWriteups-main/Web Exploitation CTF/UltraTech.md",
-    "TryHackMeWriteups-main/Web Exploitation CTF/Python Playground.md"
+    "TryHackMeWriteups-main/Web Exploitation CTF/UltraTech.md"
   ]
 }
