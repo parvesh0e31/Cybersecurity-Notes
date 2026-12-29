@@ -8,22 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b16dd8282cf9e8a0",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Other Rooms"
-            }
-          },
-          {
             "id": "196acc341ab06062",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "portswigger notes/Authentication/Notes.md",
+                "file": "portswigger notes/Authentication/Lab6-Password Brute-Force via Password Change.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -31,11 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Notes"
+              "title": "Lab6-Password Brute-Force via Password Change"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,44 +194,51 @@
   },
   "active": "196acc341ab06062",
   "lastOpenFiles": [
-    "portswigger notes/Authentication/Lab3-Brute-forcing a Stay-Logged-In Cookie.md",
-    "portswigger notes/Authentication/Lab1-2FA labs.md",
-    "portswigger notes/Authentication/Lab2-Username enumeration via account lock.md",
-    "portswigger notes/Authentication/Notes.md",
-    "TryHackMeWriteups-main/Linux Fundamentals/Other Rooms.md",
-    "TryHackMeWriteups-main/Linux Fundamentals/Linux Strength Training.md",
-    "TryHackMeWriteups-main/Linux Fundamentals/Linux Modules.md",
-    "TryHackMe Notes/cybersecurity101/TryHackMe Linux Fundamentals Part 2.md",
-    "TryHackMeWriteups-main/GRC/Governance & Regulations.md",
-    "Untitled.md",
-    "TryHackMeWriteups-main/Windows Fundamentals/Windows_Basics.md",
-    "TryHackMeWriteups-main/Windows Fundamentals/Windows Command Line.md",
-    "TryHackMeWriteups-main/Windows Fundamentals/Other Rooms.md",
-    "TryHackMeWriteups-main/Windows Fundamentals",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Insecure_Data_Handling/exploit.py",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Insecure_Data_Handling/decode.py",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Insecure_Data_Handling/Walkthrough.md",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Application_Design_Flaws/endpoints.py",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Application_Design_Flaws/decrypt.py",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Application_Design_Flaws/app-1763304148639.py",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Application_Design_Flaws/Walkthrough.md",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Module_Overview.md",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Insecure_Data_Handling",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/IAAA_Failures.md",
-    "TryHackMeWriteups-main/Web/OWASP_Top10_2025/Application_Design_Flaws",
-    "TryHackMeWriteups-main/Web/Insecure_Deserialisation/index.php",
-    "TryHackMeWriteups-main/Web/Insecure_Deserialisation/Walkthrough.md",
-    "TryHackMeWriteups-main/Web/Injection_Attacks/NoSQL_Injection.md",
-    "TryHackMeWriteups-main/Web/Injection_Attacks/Module_Overview.md",
-    "TryHackMeWriteups-main/Web/Injection_Attacks/Advanced_SQL_Injection.md",
-    "TryHackMeWriteups-main/Web/Enumeration_&_Brute_Force/usernames_gmail.com.txt",
-    "TryHackMeWriteups-main/Web/Enumeration_&_Brute_Force/Walkthrough.md",
-    "TryHackMeWriteups-main/Web/Web_Application_Basics.md",
-    "TryHackMeWriteups-main/Web/Web Security Essentials.md",
-    "TryHackMeWriteups-main/Web/Web Application Security.md",
-    "TryHackMeWriteups-main/Web/SQL_Injection.md",
-    "TryHackMeWriteups-main/Web/Other_Rooms.md",
-    "TryHackMeWriteups-main/Web/Broken_Access_Control.md",
-    "TryHackMeWriteups-main/Web Exploitation CTF/UltraTech.md"
+    "TryHackMe Notes/Jr Penetration Tester/Guided Pentest  Web — RecruitX (TryHackMe).md",
+    "portswigger notes/Authentication/Lab6-Password Brute-Force via Password Change.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-9.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-85.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-84.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-83.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-82.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-81.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-80.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-8.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images/image-79.png",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/Windows Privilege Escalation.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/What the Shell?.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation/Linux Privilege Escalation.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/7. Metasploit/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/7. Metasploit/Metasploit- Meterpreter.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/7. Metasploit/Metasploit- Introduction.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/7. Metasploit/Metasploit- Exploitation.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/6. Vulnerability Research/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/6. Vulnerability Research/Vulnerability Capstone.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/6. Vulnerability Research/Vulnerabilities 101.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/6. Vulnerability Research/Exploit Vulnerabilities.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Protocols and Servers.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Protocols and Servers 2.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Passive Reconnaissance.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Nmap Post Port Scans.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Nmap Live Host Discovery.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Nmap Basic Port Scans.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Nmap Advanced Port Scans.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Net Sec Challenge.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security/Active Reconnaissance.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/Burp Suite- The Basics.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/Burp Suite- Repeater.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/Burp Suite- Other Modules.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/Burp Suite- Intruder.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/4. Burp Suite/Burp Suite- Extensions.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/3. Intro to Web Hacking/images",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/3. Intro to Web Hacking/Walking An Application.md",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/8. Privilege Escalation",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/7. Metasploit",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/6. Vulnerability Research",
+    "TryHackMe Notes/Github2 thm-jrPenTester-main/5. Network Security"
   ]
 }
